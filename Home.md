@@ -28,3 +28,6 @@ Develop the following predictive and correlative models for computation of visco
 7. Katti Chaudhry
 
 ***
+### Task
+
+Create a method for storing intermediate data of computation. This intermediate data has a lot of information necessary for analysis that is lost by the end
