@@ -2,20 +2,14 @@
 
 ### Task
 
-Convert loaded from excel data into usable numpy data. This will allow us to do various computations. Variables like x1, etaSystem, rhoSystem, etc need to be converted into numpy format.
-
-***
-
-### Task
-
 Develop the following predictive and correlative models for computation of viscosity
 
-1. Bingham
-2. Frenkel
-3. Kendall Munroe
-4. Hind and Ubbelhode
-5. Refutas
-6. Sutherland Wassiljeva
+1. Bingham - Completed
+2. Frenkel - Completed
+3. Kendall Munroe - Completed
+4. Hind and Ubbelhode - Completed
+5. Refutas 
+6. Sutherland Wassiljeva 
 7. Gambill
 8. Nhaesi Asfour relation
 
